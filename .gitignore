@@ -1,0 +1,7 @@
+data/
+parquet/
+clean/
+*.zip
+*.db
+.ipynb_checkpoints/
+__pycache__/
